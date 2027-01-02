@@ -71,8 +71,8 @@ jobs:
       - name: Extract GLib headers
         shell: bash
         run: >
-          unzip ./third-party/autotrace/distribute/win/3rdparty/glib-dev_2.34.3-1_win64.zip
-          -d ./third-party/glib
+          7z x ./third-party/autotrace/distribute/win/3rdparty/glib-dev_2.34.3-1_win64.zip
+          -o./third-party/glib
 
       - name: Install uv
         uses: astral-sh/setup-uv@v7
