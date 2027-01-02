@@ -28,7 +28,7 @@ pyautotrace = "autotrace.__main__:main"
 [dependency-groups]
 dev = [
     "cython>=3.2.5,<3.4.0",
-    "prek>=0.4.5,<0.6.0",
+    "prek>=0.4.5,<0.7.0",
     "setuptools>=82.0.1,<84.3.0",
     {include-group = "standard"},
 ]
